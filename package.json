@@ -1,0 +1,24 @@
+{
+  "name": "voytek-typescript-template",
+  "version": "1.0.0",
+  "description": "Template to start TS projects",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WoytazEiT/Voytek-typescript-template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WoytazEiT/Voytek-typescript-template/issues"
+  },
+  "homepage": "https://github.com/WoytazEiT/Voytek-typescript-template#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
